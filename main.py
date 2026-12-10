@@ -8,9 +8,9 @@ and also prints it to stdout.
 import os
 
 SENTENCE = (
-    "Let friends mint a shared streak badge only when both check in "
-    "every day, so skipping a day means letting your teammate down, "
-    "not just yourself."
+    "Two friends mint one shared streak badge after 7 days of "
+    "checking in together — skip a day and you let your teammate "
+    "down, not just yourself."
 )
 
 
